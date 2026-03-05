@@ -41,7 +41,7 @@ Portfolio-Website
 🌍 Language Translator
 
 ⚙️ How to Run
-git clone https://github.com/prathameshunde27/portfolio-website.git
+git clone https://github.com/prathameshunde27/portfolio.git
 
 Open index.html in your browser.
 
